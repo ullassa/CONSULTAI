@@ -1,0 +1,14 @@
+streamlit
+scikit-learn
+PyPDF2
+pdfplumber
+openai
+requests
+beautifulsoup4
+langchain
+python-dotenv
+
+
+
+
+
